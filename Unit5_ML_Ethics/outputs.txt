@@ -1,0 +1,52 @@
+===== Practical 25: Naive Bayes classifier =====
+[5, 72] -> Pass {'Fail': 0.0009, 'Pass': 0.9991}
+[3, 52] -> Fail {'Fail': 1.0, 'Pass': 0.0}
+
+===== Practical 26: Min-Max Scaling and Standardization =====
+Original:
+    age  salary
+0   18   15000
+1   22   25000
+2   30   40000
+3   45   60000
+4   60   90000
+
+Min-Max:
+      age  salary
+0  0.000   0.000
+1  0.095   0.133
+2  0.286   0.333
+3  0.643   0.600
+4  1.000   1.000
+
+Standardized:
+      age  salary
+0 -1.094  -1.160
+1 -0.836  -0.786
+2 -0.322  -0.225
+3  0.643   0.524
+4  1.608   1.647
+
+===== Practical 27: Exam outcome prediction =====
+Asha 92 35 -> 89.3 Distinction
+Ravi 70 22 -> 61.0 Pass
+Neha 45 30 -> 63.0 Fail
+Aman 60 8 -> 36.0 Fail
+
+===== Practical 28: Bias-Variance tradeoff =====
+depth  train  test
+1      0.82   0.87
+3      0.86   0.84
+5      0.90   0.83
+10     1.00   0.81
+None   1.00   0.81
+Low depth = high bias (underfit); large train-test gap = high variance (overfit)
+
+===== Practical 29: Confusion matrix accuracy =====
+TP=4 TN=4 FP=1 FN=1
+Accuracy = 80.00%
+
+===== Practical 30: Loan approval: precision, recall, F1 =====
+TP=4 FP=2 FN=2
+Precision=0.67 Recall=0.67 F1=0.67
+

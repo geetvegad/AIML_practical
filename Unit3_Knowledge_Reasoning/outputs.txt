@@ -1,0 +1,41 @@
+===== Practical 13: Blocks World =====
+{'A': 'table', 'B': 'A', 'C': 'B'} -> valid
+  clear blocks: ['C']
+{'A': 'table', 'B': 'A', 'C': 'A'} -> invalid
+{'A': 'B', 'B': 'A', 'C': 'table'} -> invalid
+
+===== Practical 14: Elective course recommendation =====
+Interests/skills (comma separated): Machine Learning: 2 match(es)
+Data Science: 2 match(es)
+
+===== Practical 15: Resolution and Unification =====
+Empty clause derived, unifier: {}
+Theorem proved
+
+===== Practical 16: Semantic Network + Forward Chaining =====
+Inferred: Bird can_do breathe
+Inferred: Canary can fly
+Inferred: Canary has wings
+Inferred: Canary is_a Animal
+Inferred: Tweety color yellow
+Inferred: Tweety is_a Bird
+Inferred: Canary can_do breathe
+Inferred: Tweety can fly
+Inferred: Tweety can_do breathe
+Inferred: Tweety has wings
+Inferred: Tweety is_a Animal
+
+===== Practical 17: Legal Eligibility Checker =====
+Asha
+  Voting: Eligible
+  Driving: Eligible
+  Employment: Not eligible
+Rahul
+  Voting: Not eligible
+  Driving: Not eligible
+  Employment: Not eligible
+
+===== Practical 18: Fault Diagnosis Expert System =====
+Symptoms: brake_noise, lights_ok, low_coolant, no_lights, no_start, overheating
+Enter symptoms (comma separated): Diagnosis: Battery is dead
+

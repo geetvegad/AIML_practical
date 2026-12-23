@@ -1,0 +1,42 @@
+===== Practical 7: Greedy Best-First Search =====
+Greedy path: [s,a,c,g]
+
+===== Practical 8: A* Search =====
+Optimal path: [s,a,b,c,g], cost = 8
+
+===== Practical 9: Hill Climbing =====
+x=0 value=1
+x=1 value=14
+x=2 value=25
+x=3 value=34
+x=4 value=41
+x=5 value=46
+x=6 value=49
+x=7 value=50
+Maximum at x=7, value=50
+
+===== Practical 10: Simulated Annealing =====
+Hill climbing stops at x=2 value=8
+Simulated annealing best x=8 value=15
+
+===== Practical 11: Map Coloring (CSP) =====
+wa = red
+nt = green
+sa = blue
+q = red
+nsw = green
+v = red
+t = red
+
+===== Practical 12: N-Queens =====
+Solution: [4,2,7,3,6,8,5,1]
+. . . Q . . . . 
+. Q . . . . . . 
+. . . . . . Q . 
+. . Q . . . . . 
+. . . . . Q . . 
+. . . . . . . Q 
+. . . . Q . . . 
+Q . . . . . . . 
+Total solutions: 92
+

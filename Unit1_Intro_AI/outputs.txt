@@ -1,0 +1,35 @@
+===== Practical 1: Knowledge Base (facts, predicates, clauses, goals) =====
+geet is enrolled in ai
+geet is enrolled in python
+aman is enrolled in ai
+riya is enrolled in dbms
+Classmates in ai: aman, geet
+
+===== Practical 2: Arithmetic, Factorial, Fibonacci =====
+Sum=26 Diff=14 Product=120 Quotient=3.3333333333333335 Mod=2
+Factorial of 5 = 120
+Fibonacci: [0,1,1,2,3,5,8,13,21,34]
+
+===== Practical 3: List operations =====
+Append: [1,2,3,4,5]
+Reverse: [5,4,3,2,1]
+3 is a member
+Length: 5
+
+===== Practical 4: Timetable database =====
+Dr Sharma teaches: ai
+Python: faculty prof_verma, room lab2
+Subjects in r101: [ai,maths]
+Monday 09:00 ai dr_sharma r101
+Monday 10:00 python prof_verma lab2
+
+===== Practical 5: Student classification =====
+geet -> topper
+neha -> topper
+aman -> average
+ravi -> average
+riya -> fail
+
+===== Practical 6: BFS shortest path =====
+Shortest path a->g: [a,b,d,f,g]
+

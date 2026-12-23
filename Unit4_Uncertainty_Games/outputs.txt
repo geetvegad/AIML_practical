@@ -1,0 +1,41 @@
+===== Practical 19: Bayes' Theorem =====
+P(Positive) = 0.1085
+P(Disease | Positive) = 0.0876
+P(Disease | Negative) = 0.00056
+
+===== Practical 20: Bayesian Network (Burglary-Alarm) =====
+P(J,M,A,~B,~E) = 0.000628
+P(Burglary | John calls, Mary calls) = 0.2842
+
+===== Practical 21: Confidence factors =====
+after fever: CF(flu) = 0.560
+after cough: CF(flu) = 0.692
+after no_bodyache: CF(flu) = 0.615
+
+===== Practical 22: Weather prediction =====
+humidity=high, temp=low -> Rain (70.59%)
+humidity=low, temp=high -> Sunny (70.59%)
+
+===== Practical 23: Tic-Tac-Toe (Min-Max) =====
+1 | 2 | 3
+4 | 5 | 6
+7 | 8 | 9
+
+Your move (O), 1-9: O | 2 | 3
+4 | X | 6
+7 | 8 | 9
+
+Your move (O), 1-9: O | O | X
+4 | X | 6
+7 | 8 | 9
+
+Your move (O), 1-9: O | O | X
+O | X | 6
+X | 8 | 9
+
+Winner: X
+
+===== Practical 24: Alpha-Beta Pruning =====
+Min-Max: value=5, leaves evaluated=8
+Alpha-Beta: value=5, leaves evaluated=5
+
